@@ -125,7 +125,7 @@
     "sanitize-filename": "1.6.3",
     "semver": "7.6.3",
     "sqlite3": "5.1.6",
-    "tar": "6.2.1",
+    "tar": "8.0.2",
     "tinycolor2": "1.6.0",
     "tslib": "2.7.0",
     "useragent-generator": "1.1.1-amkt-22079-finish.0",
